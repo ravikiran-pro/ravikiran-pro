@@ -1,79 +1,158 @@
-# M S Ravikiran
+<p align="center">
+  <img src="assets/banner.svg" alt="M S Ravikiran, full-stack and AI engineer at Arka Labs in Chennai" width="100%">
+</p>
 
-**Full-stack and AI engineer, Chennai, India. Remote, for clients worldwide.**
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Archivo&weight=600&size=24&duration=3000&pause=900&color=FFD400&center=true&vCenter=true&width=820&height=60&lines=I+build+MVPs%2C+add+AI+to+products+and+automate+workflows;Remote+for+clients+worldwide+%C2%B7+Chennai%2C+India;Open+to+freelance+and+remote+contract+work" alt="Typing introduction">
+</p>
 
-I build MVPs, add AI to existing products and automate workflows. I work through **Arka Labs**, my registered studio, on a written scope with fixed-price milestones or a monthly retainer.
+<p align="center">
+  <a href="https://arkalabs.xyz"><img src="https://img.shields.io/badge/Arka_Labs-arkalabs.xyz-FFD400?style=for-the-badge&labelColor=000000" alt="Arka Labs website"></a>
+  <a href="https://github.com/ravikiran-pro"><img src="https://img.shields.io/badge/GitHub-ravikiran--pro-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/rav1K"><img src="https://img.shields.io/badge/LinkedIn-rav1K-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://gitlab.com/Ravikiran412"><img src="https://img.shields.io/badge/GitLab-Ravikiran412-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab"></a>
+  <a href="https://www.npmjs.com/package/qdm-component-library"><img src="https://img.shields.io/badge/npm-qdm--component--library-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm package"></a>
+  <a href="mailto:proraviki@gmail.com"><img src="https://img.shields.io/badge/Email-proraviki%40gmail.com-00FF6A?style=for-the-badge&logo=gmail&logoColor=black" alt="Email"></a>
+</p>
 
-[Website: arkalabs.xyz](https://arkalabs.xyz) · [Email: proraviki@gmail.com](mailto:proraviki@gmail.com) · [GitLab](https://gitlab.com/Ravikiran412) · Reply within 1 business day · 11am to 9pm IST, flexible
+<p align="center">
+  <img src="https://img.shields.io/badge/Open_to-freelance_%26_remote_contracts-00FF6A?style=flat-square&labelColor=000000" alt="Open to freelance and remote contracts">
+  <img src="https://img.shields.io/badge/Based_in-Chennai%2C_India-FFD400?style=flat-square&labelColor=000000" alt="Based in Chennai">
+  <img src="https://img.shields.io/badge/Replies-within_1_business_day-FFFFFF?style=flat-square&labelColor=000000" alt="Replies within one business day">
+</p>
 
 ---
 
-## Status
+## What I've been doing
 
-- Open to **freelance, contract and remote** work: product builds, AI features, workflow automation and codebase audits.
-- Currently building the next **Rquest** milestone through Arka Labs.
+| When | What |
+|---|---|
+| **Now** | Building the next **Rquest** milestone through Arka Labs. |
+| **Dec 2026** | Published [**wan2.2-lab**](https://github.com/ravikiran-pro/wan2.2-lab), an open-source Wan 2.2 AI video lab with an MCP server and an agent skill. |
+| **Dec 2026** | Contributing to open source, starting with [**opensky**](https://github.com/ravikiran-pro/opensky), an Electron desktop assistant. |
+| **Nov 2026** | Shipped an [**AI course platform**](https://learning-platform-ecru-alpha.vercel.app), with an AI content workflow that drafts lessons and a person reviews each one. |
+| **Oct 2026** | Delivered the first Rquest milestone on 28 Oct 2026, my first full project as **Arka Labs**. |
+| **Sep 2026** | Registered **Arka Labs** as my software studio in Chennai. |
 
 ---
 
-## What I build
+## Stats
 
-| Offer | What you get |
-|---|---|
-| **SaaS products** | Multi-tenant apps with sign-in, roles, subscriptions and an admin dashboard, with a staging link every week. |
-| **Marketplaces** | Buyer and seller apps with catalogues, bulk CSV import, search by location, live chat that turns into quotes, checkout and a merchant dashboard. |
-| **APIs and backend** | REST and GraphQL APIs on Node and PostgreSQL, with migrations, sign-in, roles and rate limits. Kafka events where several services must agree. |
-| **AI integrations** | Chat that answers from your documents, agents that call your tools, and pipelines for drafting, extraction and test generation. Output is checked against a schema before it is stored or shown, and actions wait for approval. |
-| **Workflow automation** | Flows that join your CRM, inbox, sheets, WhatsApp and AI agents, so leads, invoices and follow-ups move on their own. Low-code (n8n, Make, Zapier) or code-first (Temporal, Inngest, Trigger.dev), self-hosted if the data must stay with you. |
-| **Audit and rescue** | A codebase you inherited, read end to end: risks ranked by cost, then the fixes that unblock shipping. |
-| **Research and consulting** | Architecture and stack choices, AI feasibility, and whether to build, buy or automate. A written recommendation after each call. |
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ravikiran-pro&show_icons=true&hide_border=true&bg_color=000000&title_color=FFD400&text_color=FFFFFF&icon_color=00FF6A&ring_color=FFD400" alt="GitHub stats" height="170">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ravikiran-pro&layout=compact&hide_border=true&bg_color=000000&title_color=FFD400&text_color=FFFFFF" alt="Top languages" height="170">
+</p>
 
-### How I work
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=ravikiran-pro&hide_border=true&background=000000&stroke=FFD400&ring=FFD400&fire=00FF6A&currStreakLabel=FFD400&sideLabels=FFFFFF&dates=FFFFFF" alt="GitHub streak" width="495">
+</p>
 
-- **Written scope first.** You get a short scope with milestones you can check before any code is written.
-- **Staging every week.** You get a link to working software you can click through.
-- **A straight answer on fit.** If the work is not a good fit, I say so and point you to someone better suited where I can.
-- **Handover you can use.** The code lives in your repository, with setup notes a new engineer can follow.
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ravikiran-pro&bg_color=000000&color=FFFFFF&line=FFD400&point=00FF6A&area=true&hide_border=true" alt="Contribution activity" width="100%">
+</p>
 
-### Engagement options
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=ravikiran-pro&theme=onedark&column=7&margin-w=8" alt="GitHub trophies">
+</p>
 
-| Option | Terms |
-|---|---|
-| **Milestone build** | Fixed price per milestone, paid on delivery of something you can use. 2 to 8 weeks typical, 30 days of support, you own the code on payment. |
-| **Monthly retainer** | 40 hours a month after launch: new features, AI additions and fixes. Rolling, with notice to end. |
-| **Audit and rescue** | One week, fixed price: written audit, ranked fix list, each fix quoted separately. No lock-in. |
-| **Research and consulting** | Quoted per engagement, with a written summary after each call. |
+---
+
+## Play the snake on my contribution graph
+
+The snake eats through my GitHub contribution graph. It regenerates every 12 hours from the `snake` workflow.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ravikiran-pro/ravikiran-pro/output/github-contribution-grid-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/ravikiran-pro/ravikiran-pro/output/github-contribution-grid-snake.svg" alt="Snake eating the contribution graph" width="100%">
+  </picture>
+</p>
+
+---
+
+## Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,nodejs,express,fastify,graphql,go,postgres,prisma,mongodb,openai,aws,docker,kafka,cloudflare,vercel,git,playwright" alt="Tech stack">
+</p>
+
+- **Frontend:** React, Next.js, TypeScript, Redux, Tailwind CSS, Tiptap
+- **Backend:** Node.js, Express, Fastify, GraphQL, Socket.IO, Go
+- **Data:** PostgreSQL, Prisma, Sequelize, MongoDB, ArangoDB
+- **AI and automation:** OpenAI, Mastra, LangChain, Vercel AI SDK, Playwright, n8n
+- **Infrastructure:** Cloudflare Workers, Vercel, AWS Lambda, Kafka, Docker, Git
 
 ---
 
 ## Selected work
 
+<table>
+  <tr>
+    <td width="42%" valign="top">
+      <img src="assets/rquest-720.webp" alt="Rquest, a hyper-local marketplace" width="100%">
+    </td>
+    <td valign="top">
+      <h3>Rquest, a marketplace for local shops</h3>
+      <p><b>Sole engineer, Arka Labs</b> · <a href="https://rquest.onrender.com">Live site</a></p>
+      <p>Neighbourhood shops sell to customers within 150 km. Passwordless sign-in, bulk CSV catalogue import, merchant storefronts, live chat that carries quotations into checkout, and a merchant dashboard.</p>
+      <p><code>React</code> <code>Vite</code> <code>Express</code> <code>PostgreSQL</code> <code>Socket.IO</code> <code>Gemini</code> <code>Cloudflare R2</code></p>
+    </td>
+  </tr>
+</table>
+
 | Project | Role | What it does | Stack |
 |---|---|---|---|
-| **[Rquest](https://rquest.onrender.com)**, a marketplace for local shops | Sole engineer, Arka Labs | Neighbourhood shops sell to customers within 150 km. Passwordless sign-in, bulk CSV catalogue import, merchant storefronts, live chat that carries quotations into checkout, merchant dashboard. | React, Vite, Express, Sequelize, PostgreSQL, Socket.IO, Gemini, Cloudflare R2 |
-| **[AI course platform](https://learning-platform-ecru-alpha.vercel.app)** | Owner | Structured learning tracks where AI drafts module content and a person reviews it before a learner sees it. Code runner in the browser. Source: [learning-platform](https://github.com/ravikiran-pro/learning-platform), workflow: [learning-platform-mastra](https://github.com/ravikiran-pro/learning-platform-mastra) | Next.js, TypeScript, Prisma, PostgreSQL, Mastra, OpenAI |
-| **Audio Digest**, continuing education for clinicians | Senior Software Developer, Programming.com | Converted the CME content platform to multi-tenant, built the admin dashboard with role-based access and the Prisma database setup. [audio-digest.org](https://www.audio-digest.org) | React, Node.js, Prisma, PostgreSQL |
-| **Lending platform** for a financial client | Senior Software Developer, Programming.com | Metadata-driven platform: dynamic forms, field mapping, calculations, a rule engine and legal document generation. Refactored a legacy codebase into modular services. | React, Node.js, TypeScript, PostgreSQL, GraphQL |
-| **Colabo**, AI assistants for team collaboration | Senior Full Stack Engineer, Crayon'd | Real-time workspaces. An OpenAI assistant calls tools to create tasks, take notes and run brainstorms, and waits for approval before it acts. Slack integration. [Code on GitLab](https://gitlab.com/Ravikiran412/colabo-ia) | React, Redux, Node.js, Go, GraphQL, WebSockets, OpenAI, Slack API |
-| **QDM**, a no-code platform for AINQA | Senior Full Stack Engineer, Crayon'd | Drag-and-drop UI builder that compiles JSON metadata into React or React Native code, with AI code generation. Component library on [npm](https://www.npmjs.com/package/qdm-component-library). | React, TypeScript, MUI, Redux, Express, ArangoDB, OpenAI |
-| **AI test generator** for an automotive testing platform | Senior Full Stack Engineer, Crayon'd | Turns user stories and UI mockups into end-to-end Playwright tests, with reporting and an execution pipeline. | React, Node.js, OpenAI, Playwright |
-| **CaratLane**, digital gold and store operations | Full Stack Engineer, Crayon'd | Digital gold buying and selling, refund management, store appointments, analytics and vendor reporting. [caratlane.com](https://www.caratlane.com) | Node.js, MongoDB, MySQL, AWS ECS, AWS Lambda, Kafka |
-| **Auction room app** for Chennai Super Kings | Front-end developer, Crayon'd | The app the team used at the IPL 2021 auction, with live socket updates as bids came in. | React, Firebase, Socket.IO |
-| **Credit Nirvana**, legal notices for unpaid loans | Developer | The module that generates legal notices for lenders on the debt management platform. [creditnirvana.ai](https://www.creditnirvana.ai) | React, Bootstrap |
-| **Emtax**, VAT software for the Gulf | Developer | Features, fixes and client support for businesses in Saudi Arabia, Bahrain and the UAE. [emtaxtech.com](https://emtaxtech.com) | JavaScript, jQuery, Node.js, PostgreSQL |
+| **[AI course platform](https://learning-platform-ecru-alpha.vercel.app)** | Owner | Learning tracks where AI drafts module content and a person reviews it before a learner sees it. Code runner in the browser. | Next.js, Prisma, Mastra, OpenAI |
+| **Audio Digest**, continuing education for clinicians | Senior Software Developer, Programming.com | Converted the CME platform to multi-tenant, with an admin dashboard and role-based access. [audio-digest.org](https://www.audio-digest.org) | React, Node.js, Prisma, PostgreSQL |
+| **Lending platform** for a financial client | Senior Software Developer, Programming.com | Dynamic forms, field mapping, calculations, a rule engine and legal document generation. | React, Node.js, GraphQL, PostgreSQL |
+| **Colabo**, AI assistants for team collaboration | Senior Full Stack Engineer, Crayon'd | An OpenAI assistant calls tools to create tasks and notes, and waits for approval before it acts. Slack integration. [Code on GitLab](https://gitlab.com/Ravikiran412/colabo-ia) | React, Node.js, Go, GraphQL, OpenAI |
+| **QDM**, a no-code platform for AINQA | Senior Full Stack Engineer, Crayon'd | Compiles JSON metadata into React or React Native code, with AI code generation. Component library on [npm](https://www.npmjs.com/package/qdm-component-library). | React, TypeScript, MUI, Express, ArangoDB |
+| **AI test generator** | Senior Full Stack Engineer, Crayon'd | Turns user stories and UI mockups into end-to-end Playwright tests, with reporting. | React, Node.js, OpenAI, Playwright |
+| **CaratLane**, digital gold and store operations | Full Stack Engineer, Crayon'd | Digital gold, refunds, store appointments, analytics and vendor reporting on AWS Lambda and Kafka. [caratlane.com](https://www.caratlane.com) | Node.js, MongoDB, MySQL, AWS, Kafka |
+| **Auction room app** for Chennai Super Kings | Front-end developer, Crayon'd | The app the team used at the IPL 2021 auction, with live bid updates. | React, Firebase, Socket.IO |
+| **Credit Nirvana** and **Emtax** | Developer | Legal notices for unpaid loans, and VAT software for businesses in the Gulf. | React, Node.js, PostgreSQL |
 
 ---
 
 ## Open source
 
-Public code I have written and reused on client work:
+<p align="center">
+  <a href="https://github.com/ravikiran-pro/wan2.2-lab"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ravikiran-pro&repo=wan2.2-lab&bg_color=000000&title_color=FFD400&text_color=FFFFFF&icon_color=00FF6A&hide_border=true" alt="wan2.2-lab"></a>
+  <a href="https://github.com/ravikiran-pro/learning-platform"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ravikiran-pro&repo=learning-platform&bg_color=000000&title_color=FFD400&text_color=FFFFFF&icon_color=00FF6A&hide_border=true" alt="learning-platform"></a>
+  <br>
+  <a href="https://github.com/ravikiran-pro/docs-collab"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ravikiran-pro&repo=docs-collab&bg_color=000000&title_color=FFD400&text_color=FFFFFF&icon_color=00FF6A&hide_border=true" alt="docs-collab"></a>
+  <a href="https://github.com/ravikiran-pro/simple-proxy"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ravikiran-pro&repo=simple-proxy&bg_color=000000&title_color=FFD400&text_color=FFFFFF&icon_color=00FF6A&hide_border=true" alt="simple-proxy"></a>
+  <br>
+  <a href="https://github.com/ravikiran-pro/kafka-alert-rule-engine"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ravikiran-pro&repo=kafka-alert-rule-engine&bg_color=000000&title_color=FFD400&text_color=FFFFFF&icon_color=00FF6A&hide_border=true" alt="kafka-alert-rule-engine"></a>
+  <a href="https://github.com/ravikiran-pro/node-fastify-boilerplate"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ravikiran-pro&repo=node-fastify-boilerplate&bg_color=000000&title_color=FFD400&text_color=FFFFFF&icon_color=00FF6A&hide_border=true" alt="node-fastify-boilerplate"></a>
+</p>
 
-- **[docs-collab](https://github.com/ravikiran-pro/docs-collab)**: a Tiptap real-time collaborative editor with live multi-cursor presence, versioning and conflict-safe updates.
-- **[simple-proxy](https://github.com/ravikiran-pro/simple-proxy)**: an edge CORS proxy on Cloudflare Workers with Turnstile checks and m3u8 media streams.
-- **[kafka-alert-rule-engine](https://github.com/ravikiran-pro/kafka-alert-rule-engine)**: a rule engine that evaluates alert conditions over Kafka event streams.
-- **[node-fastify-boilerplate](https://github.com/ravikiran-pro/node-fastify-boilerplate)**: a Fastify API starter with structured routes and env config.
-- **[covid19hires](https://github.com/ravikiran-pro/covid19hires)**: a hiring board and its Flask API, built during the pandemic.
+Public code I've written, and reused on client work: a Tiptap real-time editor, an edge CORS proxy with Turnstile checks, a Kafka rule engine, and a Fastify API starter. All repositories are at [github.com/ravikiran-pro](https://github.com/ravikiran-pro?tab=repositories).
 
-All repositories: [github.com/ravikiran-pro](https://github.com/ravikiran-pro?tab=repositories)
+---
+
+## Services
+
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <h4>Build</h4>
+      <p><b>SaaS products</b>, multi-tenant with sign-in, roles, subscriptions and an admin dashboard.</p>
+      <p><b>Marketplaces</b>, with catalogues, bulk import, location search, chat that turns into quotes, and checkout.</p>
+      <p><b>APIs and backend</b>, REST and GraphQL on Node and PostgreSQL, with Kafka where services must agree.</p>
+    </td>
+    <td valign="top" width="50%">
+      <h4>Add AI and automate</h4>
+      <p><b>AI integrations</b>, chat over your documents, agents that call your tools, and extraction pipelines. Output is checked against a schema before it is shown.</p>
+      <p><b>Workflow automation</b>, with n8n, Make or Zapier flows that join your CRM, inbox, sheets and WhatsApp.</p>
+      <p><b>Audit and rescue</b>, a codebase read end to end, with risks ranked by cost. Research and consulting on architecture and build-or-buy decisions.</p>
+    </td>
+  </tr>
+</table>
+
+**How I work:** a written scope with milestones before any code, a staging link every week, a straight answer on fit, and code that lives in your repository.
+
+**Engagement:** fixed-price milestones (2 to 8 weeks typical, paid on delivery, you own the code) or a monthly retainer (40 hours a month after launch).
 
 ---
 
@@ -81,46 +160,27 @@ All repositories: [github.com/ravikiran-pro](https://github.com/ravikiran-pro?ta
 
 | Period | Company | Role |
 |---|---|---|
-| Oct 2026 to present | **Arka Labs** (Chennai) | Founder, sole engineer |
+| Oct 2026 to present | **Arka Labs**, Chennai | Founder, sole engineer |
 | Dec 2025 to Aug 2026 | **Programming.com** | Senior Software Developer |
 | Jul 2020 to Aug 2025 | **Crayon'd** | Senior Full Stack Engineer |
 | Aug 2019 to Jul 2020 | **Livewire** | Developer |
 
 Six years of building SaaS products, marketplaces, APIs and AI features, from front-end work at Livewire to running a studio.
 
----
-
-## Skills
-
-- **Frontend:** React, Next.js, TypeScript, JavaScript, Tailwind CSS, Redux, Tiptap
-- **Backend:** Node.js, Express, Fastify, GraphQL, Socket.IO, Go
-- **Data:** PostgreSQL, Prisma, Sequelize, MongoDB, ArangoDB
-- **AI and automation:** OpenAI, Mastra, LangChain, AI SDK, Playwright, n8n
-- **Infrastructure:** Cloudflare Workers, Vercel, AWS Lambda, Kafka, Docker, Git
-
----
-
-## Education
-
-- **B.E. Production Engineering**, Sri Sairam Engineering College, Chennai (2016 to 2019)
-- **Diploma in Automobile Engineering**, V. Ramakrishna Polytechnic, Chennai (2015 to 2018)
+**Education:** B.E. Production Engineering, Sri Sairam Engineering College (2016 to 2019) · Diploma in Automobile Engineering, V. Ramakrishna Polytechnic (2015 to 2018)
 
 ---
 
 ## Arka Labs
 
-Arka Labs is my registered software studio in Chennai (registered 24 Sep 2026, MSME, Micro, computer programming). We build SaaS products, marketplaces, APIs, AI integrations and workflow automation for clients worldwide, plus codebase audits and technical research. Details and current offers at [arkalabs.xyz](https://arkalabs.xyz).
+Arka Labs is my registered software studio in Chennai (registered 24 Sep 2026, MSME, Micro, computer programming). We build SaaS products, marketplaces, APIs, AI integrations and workflow automation for clients worldwide, plus codebase audits and technical research.
 
----
-
-## GitHub stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=ravikiran-pro&show_icons=true&hide_border=true&theme=default)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ravikiran-pro&layout=compact&hide_border=true)
+<p align="center">
+  <a href="https://arkalabs.xyz"><img src="assets/arka-site.png" alt="The Arka Labs website" width="70%"></a>
+</p>
 
 ---
 
 ## Contact
 
-Email **[proraviki@gmail.com](mailto:proraviki@gmail.com)** with a short description of the work, or visit **[arkalabs.xyz](https://arkalabs.xyz)** and use the contact form. I reply within one business day.
+Email **[proraviki@gmail.com](mailto:proraviki@gmail.com)** with a short description of what you're building, or visit **[arkalabs.xyz](https://arkalabs.xyz)** and use the contact form. I reply within one business day, 11am to 9pm IST, flexible.

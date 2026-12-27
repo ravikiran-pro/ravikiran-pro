@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="M S Ravikiran, full-stack and AI engineer">
+  <rect width="1200" height="300" fill="#000000"/>
+  <g stroke="#1f1f1f" stroke-width="1">
+    <line x1="0" y1="60" x2="1200" y2="60"/>
+    <line x1="0" y1="120" x2="1200" y2="120"/>
+    <line x1="0" y1="180" x2="1200" y2="180"/>
+    <line x1="0" y1="240" x2="1200" y2="240"/>
+    <line x1="120" y1="0" x2="120" y2="300"/>
+    <line x1="240" y1="0" x2="240" y2="300"/>
+    <line x1="360" y1="0" x2="360" y2="300"/>
+    <line x1="480" y1="0" x2="480" y2="300"/>
+    <line x1="600" y1="0" x2="600" y2="300"/>
+    <line x1="720" y1="0" x2="720" y2="300"/>
+    <line x1="840" y1="0" x2="840" y2="300"/>
+    <line x1="960" y1="0" x2="960" y2="300"/>
+    <line x1="1080" y1="0" x2="1080" y2="300"/>
+  </g>
+  <text x="56" y="120" font-family="Archivo, Arial Black, Arial, sans-serif" font-weight="900" font-size="96" fill="#ffffff" letter-spacing="3">M S RAVIKIRAN</text>
+  <text x="58" y="170" font-family="Archivo, Arial, sans-serif" font-weight="700" font-size="30" fill="#ffd400">Full-stack and AI engineer · Arka Labs · Chennai</text>
+  <g transform="rotate(-3 600 230)">
+    <rect x="-40" y="205" width="1280" height="50" fill="#ffd400"/>
+    <text x="40" y="240" font-family="Archivo, Arial Black, Arial, sans-serif" font-weight="900" font-size="26" fill="#000000" letter-spacing="2">REACT · NODE · POSTGRES ✦ AI FEATURES ✦ WORKFLOW AUTOMATION ✦ OPEN SOURCE ✦ FREELANCE &amp; REMOTE ✦</text>
+  </g>
+  <circle cx="1120" cy="60" r="8" fill="#00ff6a"/>
+  <text x="1138" y="66" font-family="Archivo, Arial, sans-serif" font-weight="600" font-size="20" fill="#ffffff">Open to work</text>
+</svg>
