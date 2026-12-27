@@ -22,14 +22,6 @@ I build MVPs, add AI to existing products and automate workflows, through my stu
 | **Oct&nbsp;2026** | Delivered the first Rquest milestone on 28 October. |
 | **Sep&nbsp;2026** | Registered **Arka Labs** as my software studio in Chennai. |
 
-## GitHub activity
-
-<img src="assets/stats.svg" width="100%" alt="2,192 contributions since 2019, 507 in the last year, 50 public repositories, 8 day streak. Main languages: JavaScript, TypeScript and Python.">
-
-<img src="assets/snake.svg" width="100%" alt="A snake eating my GitHub contribution graph">
-
-<sub>Counted on 27 December 2026.</sub>
-
 ## Open source
 
 <table>
