@@ -21,6 +21,6 @@
     <rect x="-40" y="205" width="1280" height="50" fill="#ffd400"/>
     <text x="40" y="240" font-family="Archivo, Arial Black, Arial, sans-serif" font-weight="900" font-size="26" fill="#000000" letter-spacing="2">REACT · NODE · POSTGRES ✦ AI FEATURES ✦ WORKFLOW AUTOMATION ✦ OPEN SOURCE ✦ FREELANCE &amp; REMOTE ✦</text>
   </g>
-  <circle cx="1120" cy="60" r="8" fill="#00ff6a"/>
-  <text x="1138" y="66" font-family="Archivo, Arial, sans-serif" font-weight="600" font-size="20" fill="#ffffff">Open to work</text>
+  <circle cx="64" cy="40" r="8" fill="#00ff6a"/>
+  <text x="82" y="47" font-family="Archivo, Arial, sans-serif" font-weight="600" font-size="20" fill="#ffffff">Open to work</text>
 </svg>
