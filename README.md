@@ -57,19 +57,6 @@
 
 ---
 
-## Play the snake on my contribution graph
-
-The snake eats through my GitHub contribution graph. It regenerates every 12 hours from the `snake` workflow.
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ravikiran-pro/ravikiran-pro/output/github-contribution-grid-snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/ravikiran-pro/ravikiran-pro/output/github-contribution-grid-snake.svg" alt="Snake eating the contribution graph" width="100%">
-  </picture>
-</p>
-
----
-
 ## Stack
 
 <p align="center">
